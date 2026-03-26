@@ -44,18 +44,6 @@ JNI is powerful! → !lufrewop si INJ
 
 ---
 
-##  Résultat
-
-L’application affiche :
-
-```
-Hello from C++ via JNI !
-Factoriel de 10 = 3628800
-Texte inverse : !lufrewop si INJ
-Somme du tableau = 150
-
-<img width="552" height="645" alt="1" src="https://github.com/user-attachments/assets/b3e66a9c-25d0-4623-bbe3-d0fc6593b86f" />
-
 
 ## Étapes principales du laboratoire
 
@@ -89,4 +77,6 @@ Somme du tableau = 150
 - Relier Java et C++  
 
 ---
+
+
 
